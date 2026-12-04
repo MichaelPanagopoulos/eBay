@@ -1,3 +1,5 @@
 originals/
 queue.csv
 exported.txt
+.DS_Store
+._*
